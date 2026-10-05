@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "braindynamo"
+dynamic = ["version"]
+description = "Classical, well-established methods for analyzing brain dynamics in fMRI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Behnam Kazemivash" }]
+keywords = ["neuroimaging", "fmri", "brain dynamics", "dynamic functional connectivity"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/bkazemivash/braindynamo"
+
+[tool.hatch.version]
+path = "src/braindynamo/__init__.py"
