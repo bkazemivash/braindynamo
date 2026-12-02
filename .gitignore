@@ -7,6 +7,7 @@ dist/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.doc/
 .ipynb_checkpoints/
 .DS_Store
 # never commit data
@@ -14,3 +15,10 @@ dist/
 *.nii.gz
 *.h5
 *.zarr/
+*.1D
+*.npy
+*.npz
+*.mat
+*.pkl
+results/
+cache/

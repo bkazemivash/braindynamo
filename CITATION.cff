@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite this software as below, and cite the original papers of the methods you use."
+title: "braindynamo: a library of established methods for brain dynamics in fMRI"
+type: software
+authors:
+  - family-names: Kazemivash
+    given-names: Behnam
+version: 0.1.0
+date-released: 2026-12-02
+doi: 10.5281/zenodo.24761892
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24761892
+    description: "Concept DOI: all versions, resolves to the latest."
+  - type: doi
+    value: 10.5281/zenodo.24761966
+    description: "Version DOI: braindynamo 0.1.0."
+license: MIT
+repository-code: "https://github.com/bkazemivash/braindynamo"
+keywords:
+  - neuroimaging
+  - fMRI
+  - brain dynamics
+  - time series analysis
+abstract: >-
+  A Python library of established, descriptive methods for brain dynamics in
+  fMRI: sliding-window and model-based dynamic connectivity, state models,
+  phase synchrony, dynamic graphs, local signal amplitude and complexity, and
+  lag structure, with harmonization, reliability, and surrogate-based null
+  tests. It works on time x features data, where features can be voxels,
+  parcels, or components.
